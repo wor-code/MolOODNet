@@ -1,0 +1,4 @@
+smiles,Label
+CCO,0.5
+CC(=O)O,1.2
+c1ccccc1,-0.3

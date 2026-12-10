@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pt
+predictions.csv
+.DS_Store
+.idea/*
